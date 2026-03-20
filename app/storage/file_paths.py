@@ -8,7 +8,8 @@ class FilePaths:
 
     def __init__(self, base_dir: Path) -> None:
         """Initialize file path helpers with a base data directory."""
-        self.data_dir = base_dir
+        self.data_dir = Path(base_dir)
+        # self.data_dir = base_dir
         self.charts_dir = self.data_dir / "charts"
         self.events_dir = self.data_dir / "events"
         self.runtime_dir = self.data_dir / "runtime"
